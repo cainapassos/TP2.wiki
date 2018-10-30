@@ -34,7 +34,7 @@ AIMD (<b>A</b>dditive <b>I</b>ncrease/<b>Multiplicative</b> <b>D</b>ecrease) req
   <tr>
     <th>ALFA</th>
     <th>BETA</th>
-    <th>THROUGHPUT (Mbits/s)</th>
+    <th width = 113>THROUGHPUT (Mbits/s)</th>
     <th>DELAY (ms)</th>
     <th>POWER</th>
   </tr>
@@ -53,11 +53,11 @@ AIMD (<b>A</b>dditive <b>I</b>ncrease/<b>Multiplicative</b> <b>D</b>ecrease) req
     <td valign=middle align=center>6,99</td>
   </tr>
   <tr>
-    <td valign=middle align=center>0,25</td>
-    <td valign=middle align=center>0,5</td>
-    <td valign=middle align=center>4,62</td>
-    <td valign=middle align=center>657</td>
-    <td valign=middle align=center>7,03</td>
+    <th valign=middle align=center>0,25</th>
+    <th valign=middle align=center>0,5</th>
+    <th valign=middle align=center>4,62</th>
+    <th valign=middle align=center>657</th>
+    <th valign=middle align=center>7,03</th>
   </tr>
   <tr>
     <td valign=middle align=center>0,25</td>
