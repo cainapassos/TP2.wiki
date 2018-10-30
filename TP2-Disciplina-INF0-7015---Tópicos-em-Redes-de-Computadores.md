@@ -81,7 +81,7 @@ Na etapa de utilizar diversas abordagens para efetuar a maximização da potênc
 ` <Link da pasta da primeira proposta [exercicioDE1] >`: https://github.com/cainapassos/TP2/tree/master/exercicioDE1
 
 <p align="justify">
-Nesta proposta foi utilizado valores pré estabelecidos de <i></i>; 
+Nesta proposta foi utilizado valores pré estabelecidos de <i>alfa</i> e <i>beta</i> e diminuido o valor do timeout ; 
 </p>
 <p align="justify">
 2. <i>congestion avoidance</i>: Esta etapa é responsável por fazer com que o tamanho da janela cresça de forma mais lenta.
