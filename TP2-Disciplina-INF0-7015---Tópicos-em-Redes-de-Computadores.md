@@ -30,7 +30,7 @@ Com os valores de cada execução, foi possível possível verificar qual a maio
 <p align="justify">
 O principal objetivo do controle de congestionamento é aumentar/diminuir a taxa de transmissão (tamanho da janela), verificando a largura de banda utilizável, evitando que ocorra alguma perda. A política de aumento aditivo pode, por exemplo, aumentar a janela de congestionamento em um valor fixo a cada RTT. Quando o congestionamento é detectado, o transmissor diminui a taxa de transmissão por um fator multiplicativo, por exemplo, diminuir a janela de congestionamento pela metade após a perda.
 
-AIMD (<b>A</b>dditive <b>I</b>ncrease/<b>M</b>ultiplicative <b>D</b>ecrease) requer um sinal binário de congestionamento. Mais frequentemente, a perda de pacotes serve como sinal, a diminuição multiplicativa é acionada quando um tempo limite ou mensagem de confirmação indica que um pacote foi perdido. Sendo assim, o algoritmo padrão do AIMD possui duas etapas conforme descritas abaixo.
+AIMD (<b>A</b>dditive <b>I</b>ncrease/<b>M</b>ultiplicative <b>D</b>ecrease) requer um sinal binário de congestionamento. Mais frequentemente, a perda de pacotes serve como sinal, a diminuição multiplicativa é acionada quando um tempo limite ou mensagem de confirmação indica que um pacote foi perdido. Sendo assim, o algoritmo padrão do AIMD pode ser descrito em duas etapas.
 
 1. <i>slow start</i>: Esta etapa é utilizada no começo de uma transmissão, onde o tamanho da janela cresce exponencialmente até atingir um limite <i>ssthresh</i>, após esse período o algoritmo entra em estado de <i>congestion avoidance</i>; 
 
