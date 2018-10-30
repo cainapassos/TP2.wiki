@@ -29,7 +29,11 @@ AIMD (<b>A</b>dditive <b>I</b>ncrease/<b>Multiplicative</b> <b>D</b>ecrease) req
 
 1. <i>slow start</i>: Esta etapa é utilizada no começo de uma transmissão, onde o tamanho da janela cresce exponencialmente até atingir um limite <i>ssthresh</i>, após esse período o algoritmo entra em estado de 
 
-2. <i>congestion avoidance</i>: Esta é responsável por fazer com que o tamanho da janela cresça de forma mais lenta;
+2. <i>congestion avoidance</i>: Esta etapa é responsável por fazer com que o tamanho da janela cresça de forma mais lenta;
+
+<p align="center">
+  <img width="400" height="480" src="https://github.com/cainapassos/TP2/blob/master/exercicioB/fcwnd.png">
+</p>
 
 </p>
 
