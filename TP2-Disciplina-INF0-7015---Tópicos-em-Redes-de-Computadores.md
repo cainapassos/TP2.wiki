@@ -76,7 +76,10 @@ A implementação do AIMD não apresentou grandes benefícios para o ganho de po
 <p align="justify">
 Na etapa de utilizar diversas abordagens para efetuar a maximização da potência, foram efetuadas duas propostas.
 </p>
+
 ### Proposta 1 - Alteração AIMD
+` <Link da pasta da primeira proposta [exercicioDE1] >`: https://github.com/cainapassos/TP2/tree/master/exercicioDE1
+
 <p align="justify">
 Nesta proposta foi utilizado valores pré estabelecidos de <i></i>; 
 </p>
