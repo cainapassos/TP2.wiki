@@ -29,8 +29,7 @@ O principal objetivo do controle de congestionamento é aumentar/diminuir a taxa
 
 AIMD (<b>A</b>dditive <b>I</b>ncrease/<b>Multiplicative</b> <b>D</b>ecrease) requer um sinal binário de congestionamento. Mais frequentemente, a perda de pacotes serve como sinal, a diminuição multiplicativa é acionada quando um tempo limite ou mensagem de confirmação indica que um pacote foi perdido. 
 </p>
-
-<table style="undefined;table-layout: fixed; width: 404px">
+<table align="center">
   <tr>
     <th>ALFA</th>
     <th>BETA</th>
