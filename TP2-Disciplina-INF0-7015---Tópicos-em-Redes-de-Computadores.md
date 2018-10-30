@@ -22,24 +22,33 @@ Com os valores de cada execução, foi possível possível verificar qual a maio
 ***
 ## Exercício de aquecimento B [40%]: Implemente um esquema AIMD Simples.
 ***
+### O algoritmo para implementação do AIMD simples, assim como a fórmula utilizada, seguiram as dicas do link abaixo.
+
+`<Stanford Congestion-Control Contest>`: http://web.stanford.edu/class/cs244/pa1.html
+
+   
 <p align="justify">
 O principal objetivo do controle de congestionamento é aumentar/diminuir a taxa de transmissão (tamanho da janela), verificando a largura de banda utilizável, evitando que ocorra alguma perda. A política de aumento aditivo pode, por exemplo, aumentar a janela de congestionamento em um valor fixo a cada RTT. Quando o congestionamento é detectado, o transmissor diminui a taxa de transmissão por um fator multiplicativo, por exemplo, diminuir a janela de congestionamento pela metade após a perda.
 
-AIMD (<b>A</b>dditive <b>I</b>ncrease/<b>Multiplicative</b> <b>D</b>ecrease) requer um sinal binário de congestionamento. Mais frequentemente, a perda de pacotes serve como sinal, a diminuição multiplicativa é acionada quando um tempo limite ou mensagem de confirmação indica que um pacote foi perdido. Sendo assim, o algoritmo padrão do AIMD possui duas etapas conforme descritas abaixo.
+AIMD (<b>A</b>dditive <b>I</b>ncrease/<b>M</b>ultiplicative <b>D</b>ecrease) requer um sinal binário de congestionamento. Mais frequentemente, a perda de pacotes serve como sinal, a diminuição multiplicativa é acionada quando um tempo limite ou mensagem de confirmação indica que um pacote foi perdido. Sendo assim, o algoritmo padrão do AIMD possui duas etapas conforme descritas abaixo.
 
-1. <i>slow start</i>: Esta etapa é utilizada no começo de uma transmissão, onde o tamanho da janela cresce exponencialmente até atingir um limite <i>ssthresh</i>, após esse período o algoritmo entra em estado de 
+1. <i>slow start</i>: Esta etapa é utilizada no começo de uma transmissão, onde o tamanho da janela cresce exponencialmente até atingir um limite <i>ssthresh</i>, após esse período o algoritmo entra em estado de <i>congestion avoidance</i>; 
 
-2. <i>congestion avoidance</i>: Esta etapa é responsável por fazer com que o tamanho da janela cresça de forma mais lenta;
-
+2. <i>congestion avoidance</i>: Esta etapa é responsável por fazer com que o tamanho da janela cresça de forma mais lenta.
+</p>
+<p align="justify">
+Para o desenvolvimento do algoritmo foi necessária a utilização de dois parâmetros, <i>alfa</i> e <i>beta</i>, <i>alfa</i> representa o valor aditivo no tamanho da janela de congestionamento, essa adição ocorre em duas situações, quando a execução se encontra em período <i>slow start</i>, ou quando o AIMD entra em período de <i>congestion avoidance</i>, o parâmetro <i>beta</i> representa o valor multiplicativo, sendo utilizado nos casos onde um congestionamento é detectado. A Figura 3 ilustra a fórmula matemática para o desenvolvimento do AIMD, onde <i>w(t)</i> é o tamanho da janela de congestionamento, <i>a</i> é o valor aditivo quando não existe congestionamento e <i>b</i> é o valor multiplicativo quando um congestionamento é detectado.  
+</p>   
 <p align="center">
-  <img width="400" height="480" src="https://github.com/cainapassos/TP2/blob/master/exercicioB/fcwnd.png">
+  <img width="500" height="80" src="https://github.com/cainapassos/TP2/blob/master/exercicioB/fcwnd.png">
 </p>
+<p align="center">
+<b>Figura 3 - Fórmula AIMD simples</b>
+</p>
+<p align="justify">
+A implementação do AIMD não apresentou grandes benefícios para o ganho de potência, porém, a técnica garante uma  melhor utilização do canal quando há competição pelo link com outros fluxos. A Tabela XXX apresenta os resultados das simulações com os respectivos valores de <i>alfa</i> e <i>beta</i>. Nesta etapa o valor de (timeout) pelos ACKs permaneceu fixo em 1 segundo (1000 ms).
 
 </p>
-
-
-
-
 <p align="center">
   <img width="400" height="480" src="https://github.com/cainapassos/TP2/blob/master/exercicioA/outputs/tabela1.png">
 </p>
