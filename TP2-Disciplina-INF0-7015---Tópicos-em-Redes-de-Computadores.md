@@ -19,6 +19,19 @@ Com os valores de cada execução, foi possível possível verificar qual a maio
 <b>Figura 2 - Potência x Janela</b>
 </p>
 
+<p align="justify">
+A Tabela 1 demonstra o resultado de todas as 15 simulações em cada janela fixa pré determinada. Conforme descrito acima, a janela fixa 10 obteve a maior potência entre as demais. Nesta etapa o valor de (timeout) pelos ACKs permaneceu fixo em 1 segundo (1000 ms).
+</p>
+
+<p align="center">
+<img width="500" height="600" src="https://github.com/cainapassos/TP2/blob/master/exercicioA/outputs/tabela1A.png">
+</p>
+<p align="center">
+<b>Tabela 1 - Resultado de todas as 15 Simulações x Janela Fixa (Throughput - Delay - Power)</b>
+</p>
+
+
+
 ***
 ## Exercício de aquecimento B [40%]: Implemente um esquema AIMD Simples.
 ***
@@ -50,7 +63,6 @@ Para o desenvolvimento do algoritmo foi necessária a utilização de dois parâ
 </p>
 <p align="justify">
 A implementação do AIMD não apresentou grandes benefícios para o ganho de potência, porém, a técnica garante uma  melhor utilização do canal quando há competição pelo link com outros fluxos, além disso, é possível afirmar que, o melhor resultado foi obtido quando o valor de <i>alfa</i> é setado com seu menor valor, implicando em uma menor adição do tamanho da janela de congestionamento. A Tabela 2 apresenta os resultados das simulações com os respectivos valores de <i>alfa</i> e <i>beta</i>. Nesta etapa o valor de (timeout) pelos ACKs permaneceu fixo em 1 segundo (1000 ms).
-
 </p>
 <p align="center">
   <img width="400" height="480" src="https://github.com/cainapassos/TP2/blob/master/exercicioA/outputs/tabela1.png">
