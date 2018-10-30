@@ -72,3 +72,17 @@ A implementação do AIMD não apresentou grandes benefícios para o ganho de po
 ***
 ## Exercício D [50%]: Tente diferentes abordagens e trabalhe para maximizar a potência
 ***
+
+<p align="justify">
+Na etapa de utilizar diversas abordagens para efetuar a maximização da potência, foram efetuadas duas propostas.
+</p>
+### Proposta 1 - Alteração AIMD
+<p align="justify">
+Nesta proposta foi utilizado valores pré estabelecidos de <i></i>; 
+</p>
+<p align="justify">
+2. <i>congestion avoidance</i>: Esta etapa é responsável por fazer com que o tamanho da janela cresça de forma mais lenta.
+</p>
+
+ 
+</p>
