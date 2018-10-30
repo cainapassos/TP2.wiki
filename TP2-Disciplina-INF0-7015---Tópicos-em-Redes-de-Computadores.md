@@ -24,13 +24,11 @@ A Tabela 1 demonstra o resultado de todas as 15 simulações em cada janela fixa
 </p>
 
 <p align="center">
-<img width="500" height="600" src="https://github.com/cainapassos/TP2/blob/master/exercicioA/outputs/tabela1A.png">
+<img width="580" height="600" src="https://github.com/cainapassos/TP2/blob/master/exercicioA/outputs/tabela1A.png">
 </p>
 <p align="center">
 <b>Tabela 1 - Resultado de todas as 15 Simulações x Janela Fixa (Throughput - Delay - Power)</b>
 </p>
-
-
 
 ***
 ## Exercício de aquecimento B [40%]: Implemente um esquema AIMD Simples.
@@ -71,5 +69,6 @@ A implementação do AIMD não apresentou grandes benefícios para o ganho de po
 <b>Tabela 2 - Valores AIMD Simples com timeout padrão (1000ms)</b>
 </p>
 
-<p align="justify">
-</p>
+***
+## Exercício D [50%]: Tente diferentes abordagens e trabalhe para maximizar a potência
+***
