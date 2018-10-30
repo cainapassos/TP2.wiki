@@ -7,7 +7,7 @@ Para a realização do exercício A, foi efetuada a variação da Janela fixa co
   <img width="600" height="480" src="https://github.com/cainapassos/TP2/blob/master/exercicioA/outputs/plot1.png">
 </p>
 <p align="center">
-<b>Figura 1 Throughput x Delay</b>
+<b>Figura 1 - Throughput x Delay</b>
 </p>
 <p align="justify">
 Com os valores de cada execução, foi possível possível verificar qual a maior potência (power) obtida, a janela com o tamanho 10 obteve maior desempenho sobre as demais atingindo um maior <i>Throughput</i> e um <i>Delay</i> consideravelmente menor. A Figura 2, demonstra a relação entre <i>Power</i> (Delay / Throughput) e o tamanho de cada janela.
@@ -16,23 +16,29 @@ Com os valores de cada execução, foi possível possível verificar qual a maio
 <img width="600" height="480" src="https://github.com/cainapassos/TP2/blob/master/exercicioA/outputs/plot2.png">
 </p>
 <p align="center">
-<b>Figura 2 Potência x Janela</b>
+<b>Figura 2 - Potência x Janela</b>
 </p>
 
 ***
 ## Exercício de aquecimento B [40%]: Implemente um esquema AIMD Simples.
 ***
 <p align="justify">
-O principal objetivo do controle de congestionamento é aumentar/diminuir a taxa de transmissão (tamanho da janela), verificando a largura de banda utilizável, evitando que ocorra alguma perda. A política de aumento aditivo pode, por exemplo, aumentar a janela de congestionamento em um valor fixo a cada RTT. Quando o congestionamento é detectado, o transmissor diminui a taxa de transmissão por um fator multiplicativo, por exemplo, diminuir a janela de congestionamento pela metade após a perda. O resultado é um comportamento do dente de serra que representa a sonda de largura de banda.
+O principal objetivo do controle de congestionamento é aumentar/diminuir a taxa de transmissão (tamanho da janela), verificando a largura de banda utilizável, evitando que ocorra alguma perda. A política de aumento aditivo pode, por exemplo, aumentar a janela de congestionamento em um valor fixo a cada RTT. Quando o congestionamento é detectado, o transmissor diminui a taxa de transmissão por um fator multiplicativo, por exemplo, diminuir a janela de congestionamento pela metade após a perda.
 
+AIMD (<b>A</b>dditive <b>I</b>ncrease/<b>Multiplicative</b> <b>D</b>ecrease) requer um sinal binário de congestionamento. Mais frequentemente, a perda de pacotes serve como sinal, a diminuição multiplicativa é acionada quando um tempo limite ou mensagem de confirmação indica que um pacote foi perdido. Sendo assim, o algoritmo padrão do AIMD possui duas etapas conforme descritas abaixo.
 
+1. <i>slow start</i>: Esta etapa é utilizada no começo de uma transmissão, onde o tamanho da janela cresce exponencialmente até atingir um limite <i>ssthresh</i>, após esse período o algoritmo entra em estado de 
 
-AIMD (<b>A</b>dditive <b>I</b>ncrease/<b>Multiplicative</b> <b>D</b>ecrease) requer um sinal binário de congestionamento. Mais frequentemente, a perda de pacotes serve como sinal, a diminuição multiplicativa é acionada quando um tempo limite ou mensagem de confirmação indica que um pacote foi perdido. 
+2. <i>congestion avoidance</i>: Esta é responsável por fazer com que o tamanho da janela cresça de forma mais lenta;
+
 </p>
+
+
+
 
 <p align="center">
   <img width="400" height="480" src="https://github.com/cainapassos/TP2/blob/master/exercicioA/outputs/tabela1.png">
 </p>
 <p align="center">
-<b>Tabela 1 Valores AIMD Simples com timeout padrão (1000ms)</b>
+<b>Tabela 1 - Valores AIMD Simples com timeout padrão (1000ms)</b>
 </p>
