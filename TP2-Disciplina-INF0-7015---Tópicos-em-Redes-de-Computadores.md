@@ -80,17 +80,20 @@ Na etapa de utilizar diversas abordagens para efetuar a maximização da potênc
 
 ### Proposta 1 - Alteração AIMD
 
-`<Link da pasta da primeira proposta [exercicioDE1] >`https://github.com/cainapassos/TP2/tree/master/exercicioDE1
+`<Link da pasta da primeira proposta [exercicioDE1]>`https://github.com/cainapassos/TP2/tree/master/exercicioDE1
 
 <p align="justify">
 Nesta proposta, foi utilizado o código AIMD descrito anteriormente, assim como os valores pré estabelecidos de <i>alfa</i> e <i>beta</i>. A alteração ocorreu no tempo de <i>timeout</i>, de 1 segundo para 80ms. Os resultados de cada simulação podem ser verificados na Tabela 3.  
 </p>
+
 <p align="center">
   <img width="400" height="480" src="https://github.com/cainapassos/TP2/blob/master/exercicioDE1/tabela3.png">
 </p>
+
 <p align="center">
 <b>Tabela 3 - Atualização AIMD Simples com timeout para (80ms)</b>
 </p>
+
 <p align="justify">
 Com a alteração do <i>timeout</i> de 1 segundo para 80ms, houve uma grande melhora na maximização da potência. Analisando a tabela é possível verificar que o menor ganho de potência é superior ao maior valor na implementação do AIMD simples do exercício B.   
 </p>
@@ -100,6 +103,10 @@ Com a alteração do <i>timeout</i> de 1 segundo para 80ms, houve uma grande mel
 `<Link da pasta da primeira proposta [exercicioDE1] >`https://github.com/cainapassos/TP2/tree/master/exercicioDE2
 
 <p align="justify">
-Nesta proposta, foi utilizado o código disponível em [Link Código Utilizado](https://github.com/greghill/koho_cc "link title")  
+Nesta proposta, foi utilizado o código disponível em <a target="direita" href="https://github.com/greghill/koho_cc">Codigo Utilizado</a>
 descrito anteriormente, assim como os valores pré estabelecidos de <i>alfa</i> e <i>beta</i>. A alteração ocorreu no tempo de <i>timeout</i>, de 1 segundo para 80ms. Os resultados de cada simulação podem ser verificados na Tabela 3.  
+
 </p>
+
+
+
