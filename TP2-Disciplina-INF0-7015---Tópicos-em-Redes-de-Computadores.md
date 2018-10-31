@@ -84,5 +84,9 @@ Na etapa de utilizar diversas abordagens para efetuar a maximização da potênc
 <p align="justify">
 Nesta proposta foi utilizado o código descrito anteriormente do AIMD com valores pré estabelecidos de <i>alfa</i> e <i>beta</i> e alterado o tempo de <i>timeout</i> de 1 segundo para 80ms. Os resultados de cada simulação podem ser verificados na Tabela 3.  
 </p>
+<p align="center">
+  <img width="400" height="480" src="https://github.com/cainapassos/TP2/blob/master/exercicioDE1/tabela3.png">
+</p>
 <p align="justify">
+
 </p>
