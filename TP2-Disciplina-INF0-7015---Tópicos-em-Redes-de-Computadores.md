@@ -1,3 +1,4 @@
+#### Obs: Antes de iniciar todos os testes se faz necessário executar o guia prático "Emulando a rede celular" previamente fornecido no EnunciadoTP2. Todos os desenvolvimentos e testes foram testados no Ubuntu 14.04 LTS e com o codigoexemplo fornecido.
 ## Exercício de aquecimento A [10%]: Variação do tamanho da janela.
 ***
 <p align="justify">
@@ -81,11 +82,7 @@ Na etapa de utilizar diversas abordagens para efetuar a maximização da potênc
 ` <Link da pasta da primeira proposta [exercicioDE1] >`: https://github.com/cainapassos/TP2/tree/master/exercicioDE1
 
 <p align="justify">
-Nesta proposta foi utilizado valores pré estabelecidos de <i>alfa</i> e <i>beta</i> e diminuido o valor do timeout ; 
+Nesta proposta foi utilizado o código descrito anteriormente do AIMD com valores pré estabelecidos de <i>alfa</i> e <i>beta</i> e alterado o tempo de <i>timeout</i> de 1 segundo para 80ms. Os resultados de cada simulação podem ser verificados na Tabela 3.  
 </p>
 <p align="justify">
-2. <i>congestion avoidance</i>: Esta etapa é responsável por fazer com que o tamanho da janela cresça de forma mais lenta.
-</p>
-
- 
 </p>
