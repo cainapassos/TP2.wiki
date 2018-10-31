@@ -103,7 +103,7 @@ Com a alteração do <i>timeout</i> de 1 segundo para 80ms, houve uma grande mel
 `<Link da pasta da primeira proposta [exercicioDE1] >`https://github.com/cainapassos/TP2/tree/master/exercicioDE2
 
 <p align="justify">
-Nesta proposta, foi utilizado o código disponível em <a target="direita" href="https://github.com/greghill/koho_cc">Codigo Utilizado</a>
+Nesta proposta, foi utilizado o código disponível em <a target="resource window" href="https://github.com/greghill/koho_cc">Codigo Utilizado</a>
 descrito anteriormente, assim como os valores pré estabelecidos de <i>alfa</i> e <i>beta</i>. A alteração ocorreu no tempo de <i>timeout</i>, de 1 segundo para 80ms. Os resultados de cada simulação podem ser verificados na Tabela 3.  
 
 </p>
