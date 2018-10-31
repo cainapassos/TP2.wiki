@@ -131,6 +131,7 @@ A Figura 4, ilustra a variação da potência entre as 22 simulações realizada
 <p align="center">
 <b>Figura 4 - Variação da potência</b>
 </p>
+
 ***
 ## Exercício E [0%]: Escolha um nome legal para o seu esquema!
 ***
