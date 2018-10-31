@@ -80,7 +80,7 @@ Na etapa de utilizar diversas abordagens para efetuar a maximização da potênc
 
 ### Proposta 1 - Alteração AIMD
 
-`<Link da pasta da primeira proposta [exercicioDE1]>`https://github.com/cainapassos/TP2/tree/master/exercicioDE1
+`<Link da primeira proposta [exercicioDE1]>` https://github.com/cainapassos/TP2/tree/master/exercicioDE1
 
 <p align="justify">
 Nesta proposta, foi utilizado o código AIMD descrito anteriormente, assim como os valores pré estabelecidos de <i>alfa</i> e <i>beta</i>. A alteração ocorreu no tempo de <i>timeout</i>, de 1 segundo para 80ms. Os resultados de cada simulação podem ser verificados na Tabela 3.  
@@ -100,7 +100,7 @@ Com a alteração do <i>timeout</i> de 1 segundo para 80ms, houve uma grande mel
 
 ### Proposta 2 - Alteração de uma Implementação BBR
 
-`<Link da pasta da primeira proposta [exercicioDE1] >`https://github.com/cainapassos/TP2/tree/master/exercicioDE2
+`<Link da Segunda proposta [exercicioDE1] > `https://github.com/cainapassos/TP2/tree/master/exercicioDE2
 
 <p align="justify">
 Nesta proposta, foi utilizado o código disponível em <a target="resource window" href="https://github.com/greghill/koho_cc">[Codigo Utilizado]</a>. O código faz a implementação do controle de congestionamento BBR - <b>B</b>ottleneck <b>B</b>andwidth and <b>R</b>ound-trip propagation. 
@@ -112,7 +112,26 @@ Embora a maioria dos algoritmos de controle de congestionamento sejam baseados e
 Algumas alterações foram adicionadas no código, como, valor inicial, mínimo, máximo, valor adicional e o valor de decremento da janela de congestionamento, o valor fixo do <i>timeout</i>. adicionado a opção de reenviar o datagrama após o limite do <i>timeout</i>.         
 </p>
 <p align="justify">
-Após as alterações informadas acima, foi efetuada a simulação com uma série de 22 repetições. O resultado de cada simulação pode ser visualizado na Tabela 4. Com a utilização do BBR, houve uma grande melhora na maximização A Tabela 4 informa o resultado de todas as simulações.
+Após as alterações informadas acima, foi efetuada a simulação com uma série de 22 repetições. O resultado de cada simulação pode ser visualizado na Tabela 4. Com a utilização do BBR, houve uma grande melhora na maximização da potência, e uma considerável utilização da largura da banda. 
 </p>
 
-https://github.com/cainapassos/TP2/blob/master/exercicioDE2/output/Tabela4.png
+<p align="center">
+  <img width="300" height="480" src="https://github.com/cainapassos/TP2/blob/master/exercicioDE2/output/Tabela4.png">
+</p>
+<p align="center">
+<b>Tabela 4 - Resultados das simulações com adaptação do BBR</b>
+</p>
+
+<p align="justify">
+A Figura 4, ilustra a variação da potência entre as 22 simulações realizadas.
+</p>
+<p align="center">
+  <img width="600" height="480" src="https://github.com/cainapassos/TP2/blob/master/exercicioDE2/output/plot.png">
+</p>
+<p align="center">
+<b>Figura 4 - Variação da potência</b>
+</p>
+***
+## Exercício E [0%]: Escolha um nome legal para o seu esquema!
+***
+BATMAN
