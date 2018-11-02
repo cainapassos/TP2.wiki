@@ -2,7 +2,7 @@
 ## Exercício de aquecimento A [10%]: Variação do tamanho da janela.
 ***
 <p align="justify">
-Para a realização do exercício A, foi efetuada a variação da Janela fixa com valores de 10 em 10, com o início da Janela em 10 e seu maior tamanho 100, com uma série de 15 repetições em cada janela fixa. O valor da janela fixa não apresenta um bom resultado, com o tamanho da janela fixa em momentos que ocorrem o congestionamento, o atraso da rede tem seu valor aumentado rapidamente. A Figura 1, ilustra os valores de <i>Throughput</i> e <i>Delay</i>(ms), é possível verificar que, quanto maior o <i>Throughput</i>, maior o <i>Delay</i>. Com os resultados de cada janela foi .          
+Para a realização do exercício A, foi efetuada a variação da Janela fixa com valores de 10 em 10, com o início da Janela em 10 e seu maior tamanho 100, com uma série de 15 repetições em cada janela fixa. O valor da janela fixa não apresenta um bom resultado, com o tamanho da janela fixa em momentos que ocorrem o congestionamento, o atraso da rede tem seu valor aumentado rapidamente. A Figura 1, ilustra os valores de <i>Throughput</i> e <i>Delay</i>(ms), é possível verificar que, quanto maior o <i>Throughput</i>, maior o <i>Delay</i>.         
 </p>
 <p align="center">
   <img width="600" height="480" src="https://github.com/cainapassos/TP2/blob/master/exercicioA/outputs/plot1.png">
